@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/imagethree"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    android:paddingLeft="@dimen/activity_horizontal_margin"
+    android:paddingRight="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    tools:context=".AddContactsActivity">
+
+    <EditText
+        android:id="@+id/contactEdit"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:textColorHint="@color/black"
+        android:textColor="@color/black"
+        android:layout_alignBottom="@+id/imageView"
+        android:layout_toLeftOf="@+id/imageView"
+        android:layout_toStartOf="@+id/imageView"
+        android:background="@drawable/edittext_background"
+        android:hint="@string/add_contact_edit"
+        android:paddingLeft="@dimen/activity_edit_margin" />
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="50dp"
+        android:onClick="contactGettingImplementation"
+        android:src="@drawable/personone" />
+
+    <TextView
+        android:id="@+id/seprate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/contactEdit"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:text="OR"
+        android:textSize="40dp" />
+
+    <EditText
+        android:id="@+id/mobileEdit"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_below="@+id/seprate"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/edittext_background"
+        android:hint="@string/add_contact_enter_number"
+        android:inputType="phone"
+        android:textColorHint="@color/black"
+        android:textColor="@color/black"
+        android:maxLength="10"
+        android:paddingLeft="@dimen/activity_edit_margin" />
+
+    <Button
+        android:id="@+id/submit"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/mobileEdit"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/button_background"
+        android:onClick="submitImplementation"
+        android:text="@string/add_contact_submit"
+        android:textColor="#fff"
+        android:textSize="20dp" />
+</RelativeLayout>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="5dp"
+    tools:context=".HelpActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/header"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Basic First Aid Instructions"
+                android:textSize="30dp"
+                android:layout_centerHorizontal="true"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/header"
+                android:layout_marginTop="10dp"
+                android:text="1. *CPR (Cardiopulmonary Resuscitation):*
+   - Call emergency services.
+   - Check for responsiveness and breathing.
+   - If not breathing, begin chest compressions: 30 compressions at a rate of 100-120 per minute, followed by 2 rescue breaths.
+   - Continue until help arrives or the person starts breathing.\n\n
+
+2. *Choking:*
+   - Determine if the person can cough or speak.
+   - If they can't, stand behind them and give abdominal thrusts (Heimlich maneuver).
+   - Continue until the object is dislodged or help arrives.\n\n
+
+3. *Severe Bleeding:*
+   - Apply direct pressure on the wound with a clean cloth or bandage.
+   - Elevate the injured area if possible.
+   - Call for medical help.\n\n
+
+4. *Burns:*
+   - For minor burns, cool the affected area under cold running water for at least 10 minutes.
+   - Cover the burn with a clean, non-stick bandage.
+   - Seek medical attention for severe burns.\n\n
+
+5. *Seizures:*
+   - Move objects away to prevent injury.
+   - Place the person on their side after the seizure subsides.
+   - Stay with them until they recover or medical help arrives.\n\n
+
+6. *Allergic Reactions:*
+   - Administer an epinephrine auto-injector (if available) for severe allergic reactions.
+   - Call for medical help.\n\n
+
+7. *Fractures and Sprains:*
+   - Immobilize the injured area using a splint or improvised materials.
+   - Apply ice to reduce swelling.
+   - Seek medical care for fractures.\n\n
+
+8. *Stroke:*
+   - Remember the FAST acronym: Face drooping, Arm weakness, Speech difficulties, Time to call emergency services.
+   - Note the time when symptoms started.\n\n
+
+9. *Heart Attack:*
+   - Call emergency services.
+   - Have the person chew an aspirin (if not allergic).
+   - Keep them calm and comfortable.\n\n
+
+10. *Heat Exhaustion/Heat Stroke:*
+    - Move to a cooler place.
+    - Drink water and rest.
+    - For heat stroke, cool the body using wet cloths and seek medical attention."
+                android:textSize="20dp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+    </ScrollView>
+</RelativeLayout>
